@@ -1,0 +1,27 @@
+# Cadence simulation, formal, synthesis & P&R artifacts
+*.log
+*.logv
+*.cmd
+*.cmd*
+*.key
+*.jou
+xcelium.d/
+.simvision/
+fv/
+timingReports/
+*.conn.rpt
+*.geom.rpt
+
+# Work / database / bulky layout files (adjust if you want to track specific reports/GDS)
+*.dat/
+*.db
+*.gds
+*.gds.gz
+streamOut.map
+work/
+snap/
+tmp/
+
+# OS / editor noise
+.DS_Store
+*.swp
