@@ -1,7 +1,10 @@
 module FullyPipelinedCore (
     input clk,
     input start,
-    output wire dummy_out
+    output wire dummy_out,
+    output wire [31:0] pc_out,
+    output wire [31:0] wb_data_out,
+    output wire wb_reg_write_out
 );
 // When input start is zero, cpu should reset
 // When input start is high, cpu start running
@@ -359,6 +362,9 @@ Mux2to1 #(.size(32)) m_Mux_RegContent( // to select whether rd should be written
     .out(rdcontent)
 );
 
-assign dummy_out = pcout;
+assign dummy_out        = pcout[0];
+assign pc_out           = pcout;
+assign wb_data_out      = rdcontent;
+assign wb_reg_write_out = wb_regWrite;
 
 endmodule

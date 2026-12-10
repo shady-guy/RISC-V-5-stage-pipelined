@@ -25,3 +25,19 @@ tmp/
 # OS / editor noise
 .DS_Store
 *.swp
+
+*.log
+*.log[0-9]*
+*.cmd
+*.cmd[0-9]*
+sim/
+*.vcd
+*.fsdb
+*.gds
+*.map
+riscv_netlist.v
+riscv_post_pnr.v
+riscv_mapped.sdc
+ccopt.spec
+report_*.txt
+pnr_*.txt
